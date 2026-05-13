@@ -1,0 +1,12 @@
+.venv/
+env/
+__pycache__/
+*.pyc
+
+
+data/
+fake_streaming/
+Stage_3_lutput.txt
+
+
+.DS_Store
